@@ -82,23 +82,23 @@
 - プラン：スロット（A／B／C）、タイトル、費用合計と内訳、プランの説明、混雑シナリオ前提。
 - プランの行：種別は次の9種のみ：attraction（アトラクション）／show（ショー）／parade（パレード）／restaurant（レストラン）／break（休憩）／move（移動）／other（その他）／purchase（購入イベント）／first10（入園後の最初の10分）。行は開始時刻を持ち、アトラクション行は推定待ち時間（分）を必ず持つ。施設の行は、その施設の公式URL（施設辞書から引いた値）を保持する。購入イベント行は、ファクト単価と対象人数（その購入でその施設を実際に利用する人数）を必ず持ち、DPA費用はこの行でのみ「単価×対象人数」で計上する（利用する行からは計上しない）。first10行は表示専用で、座標を持たず、費用計上・移動時間計算の対象にしない。
 
-### 4.1 施設辞書の初期データ（76件）
+### 4.1 施設辞書の初期データ（188件）
 
 パークの値は sea＝東京ディズニーシー、land＝東京ディズニーランド。公式所要時間が空欄の施設は、初期値が無いものである。
 
 | 施設名 | パーク | エリア | 緯度 | 経度 | 公式URL | 公式所要時間（分） |
 |---|---|---|---|---|---|---|
 | ヴェネツィアン・ゴンドラ | sea | メディテレーニアンハーバー | 35.626147 | 139.8879186 | https://www.tokyodisneyresort.jp/tds/attraction/detail/230/ | 12 |
-| スパークリング・ジュビリー・セレブレーション | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7404/ |  |
+| スパークリング・ジュビリー・セレブレーション | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7404/ | 15 |
 | ソアリン：ファンタスティック・フライト | sea | メディテレーニアンハーバー | 35.627691 | 139.885425 | https://www.tokyodisneyresort.jp/tds/attraction/detail/219/ | 5 |
-| ディズニー・クリスマス・グリーティング | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/953/ |  |
+| ディズニー・クリスマス・グリーティング | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/953/ | 15 |
 | カフェ・ポルトフィーノ | sea | メディテレーニアンハーバー | 35.6270253 | 139.8870537 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/400/ |  |
 | タートル・トーク | sea | アメリカンウォーターフロント | 35.623324 | 139.887468 | https://www.tokyodisneyresort.jp/tds/attraction/detail/246/ | 30 |
 | トイ・ストーリー・マニア！ | sea | アメリカンウォーターフロント | 35.624583 | 139.88912 | https://www.tokyodisneyresort.jp/tds/attraction/detail/218/ | 7 |
 | タワー・オブ・テラー | sea | アメリカンウォーターフロント | 35.624096 | 139.888268 | https://www.tokyodisneyresort.jp/tds/attraction/detail/243/ | 2 |
 | ニューヨーク・デリ | sea | アメリカンウォーターフロント | 35.6253888 | 139.8878656 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/422/ |  |
-| ビリーヴ！～シー・オブ・ドリームス～ | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/967/ |  |
-| スターブライト・クリスマス | sea | パークワイド | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/952/ |  |
+| ビリーヴ！～シー・オブ・ドリームス～ | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/967/ | 30 |
+| スターブライト・クリスマス | sea | パークワイド | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/952/ | 5 |
 | エンポーリオ | sea | メディテレーニアンハーバー | 35.626882 | 139.887937 |  |  |
 | アナとエルサのフローズンジャーニー | sea | ファンタジースプリングス | 35.629945 | 139.877251 | https://www.tokyodisneyresort.jp/tds/attraction/detail/255/ | 7 |
 | ラプンツェルのランタンフェスティバル | sea | ファンタジースプリングス | 35.628984 | 139.879654 | https://www.tokyodisneyresort.jp/tds/attraction/detail/256/ | 5 |
@@ -111,52 +111,52 @@
 | カスバ・フードコート | sea | アラビアンコースト | 35.628461 | 139.882695 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/463/ |  |
 | ニモ＆フレンズ・シーライダー | sea | ポートディスカバリー | 35.6249184 | 139.8825063 | https://www.tokyodisneyresort.jp/tds/attraction/detail/247/ | 5 |
 | リストランテ・ディ・カナレット | sea | メディテレーニアンハーバー | 35.625687 | 139.887773 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/408/ |  |
-| ダンス・ザ・グローブ！ | sea | アメリカンウォーターフロント | 35.624423 | 139.887676 | https://www.tokyodisneyresort.jp/tds/show/detail/7604/ |  |
+| ダンス・ザ・グローブ！ | sea | アメリカンウォーターフロント | 35.624423 | 139.887676 | https://www.tokyodisneyresort.jp/tds/show/detail/7604/ | 25 |
 | ケープコッド・クックオフ | sea | アメリカンウォーターフロント | 35.624612 | 139.885083 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/446/ |  |
-| 【環境演出】スパークリング・ジュビリー・ナイト | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7405/ |  |
+| 【環境演出】スパークリング・ジュビリー・ナイト | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7405/ | 5 |
 | ピーターパンのネバーランドアドベンチャー | sea | ファンタジースプリングス | 35.627859 | 139.8789337 | https://www.tokyodisneyresort.jp/tds/attraction/detail/257/ | 6 |
 | ジャンピン・ジェリーフィッシュ | sea | マーメイドラグーン | 35.6264458 | 139.8833143 | https://www.tokyodisneyresort.jp/tds/attraction/detail/239/ | 1 |
 | ジャスミンのフライングカーペット | sea | アラビアンコースト | 35.6283524 | 139.8810948 | https://www.tokyodisneyresort.jp/tds/attraction/detail/220/ | 2 |
 | インディ・ジョーンズ・アドベンチャー：クリスタルスカルの魔宮 | sea | ロストリバーデルタ | 35.6267129 | 139.8806129 | https://www.tokyodisneyresort.jp/tds/attraction/detail/222/ | 3 |
 | レイジングスピリッツ | sea | ロストリバーデルタ | 35.6277111 | 139.8807931 | https://www.tokyodisneyresort.jp/tds/attraction/detail/242/ | 2 |
-| スカイ・フル・オブ・カラーズ | sea | パークワイド | 35.6264517 | 139.8869221 |  |  |
-| ニューデイ、ニュードリームス | sea | パークワイド | 35.6264517 | 139.8869221 |  |  |
-| スナグリーダックリング | sea | ファンタジースプリングス | 35.6291282 | 139.8786303 |  |  |
-| ルックアウト・クックアウト | sea | ファンタジースプリングス | 35.6281697 | 139.8782511 |  |  |
+| スカイ・フル・オブ・カラーズ | sea | パークワイド | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7801/ | 5 |
+| ニューデイ、ニュードリームス | sea | パークワイド | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/7803/ | 5 |
+| スナグリーダックリング | sea | ファンタジースプリングス | 35.6291282 | 139.8786303 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/413/ |  |
+| ルックアウト・クックアウト | sea | ファンタジースプリングス | 35.6281697 | 139.8782511 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/414/ |  |
 | ファンタジースプリングス・ギフト | sea | ファンタジースプリングス | 35.6282401 | 139.8770569 |  |  |
 | ケープコッド・クックオフ（ショーダイニングエリア） | sea | アメリカンウォーターフロント | 35.624612 | 139.885083 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/447/ |  |
 | 美女と野獣“魔法のものがたり” | land | ファンタジーランド | 35.6304511 | 139.8778894 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/197/ | 8 |
 | イッツ・ア・スモールワールド | land | ファンタジーランド | 35.6304467 | 139.8812413 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/172/ | 10 |
 | プーさんのハニーハント | land | ファンタジーランド | 35.6302111 | 139.8805376 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/174/ | 5 |
-| 空飛ぶダンボ | land | ファンタジーランド | 35.6314631 | 139.8816938 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/169/ |  |
-| アリスのティーパーティー | land | ファンタジーランド | 35.6311492 | 139.8809805 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/173/ |  |
-| ベイマックスのハッピーライド | land | トゥモローランド | 35.6317007 | 139.8788382 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/196/ |  |
-| カリブの海賊 | land | アドベンチャーランド | 35.6347638 | 139.8813485 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/152/ |  |
+| 空飛ぶダンボ | land | ファンタジーランド | 35.6314631 | 139.8816938 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/169/ | 2 |
+| アリスのティーパーティー | land | ファンタジーランド | 35.6311492 | 139.8809805 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/173/ | 2 |
+| ベイマックスのハッピーライド | land | トゥモローランド | 35.6317007 | 139.8788382 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/196/ | 2 |
+| カリブの海賊 | land | アドベンチャーランド | 35.6347638 | 139.8813485 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/152/ | 15 |
 | クイーン・オブ・ハートのバンケットホール | land | ファンタジーランド | 35.6309372 | 139.8814195 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/349/ |  |
 | ミッキーのフィルハーマジック | land | ファンタジーランド | 35.6314952 | 139.8806414 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/167/ | 16 |
-| プラザパビリオン・レストラン | land | ウエスタンランド | 35.6328582 | 139.8815443 |  |  |
-| カントリーベア・シアター | land | ウエスタンランド | 35.6325284 | 139.8824532 |  |  |
-| カフェ・オーリンズ | land | アドベンチャーランド | 35.6342023 | 139.8811664 |  |  |
+| プラザパビリオン・レストラン | land | ウエスタンランド | 35.6328582 | 139.8815443 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/335/ |  |
+| カントリーベア・シアター | land | ウエスタンランド | 35.6325284 | 139.8824532 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/158/ | 15 |
+| カフェ・オーリンズ | land | アドベンチャーランド | 35.6342023 | 139.8811664 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/321/ |  |
 | イーストサイド・カフェ | land | ワールドバザール | 35.6345587 | 139.8801459 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/300/ |  |
 | ザ・ダイヤモンドホースシュー | land | ウエスタンランド | 35.6326333 | 139.8816527 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/336/ |  |
 | ウエスタンリバー鉄道 | land | アドベンチャーランド | 35.6332414 | 139.8854715 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/154/ | 15 |
 | オムニバス | land | ワールドバザール | 35.6330125 | 139.8796956 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/151/ | 6 |
 | ミッキーの家とミート・ミッキー | land | トゥーンタウン | 35.6302495 | 139.8785992 | https://www.tokyodisneyresort.jp/tdl/greeting/detail/909/ |  |
 | キャプテンフックス・ギャレー | land | ファンタジーランド | 35.6319879 | 139.8820402 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/346/ |  |
-| ディズニーシー・エレクトリックレールウェイ（ポートディスカバリー） | sea | ポートディスカバリー | 35.6250071 | 139.8856057 |  |  |
-| ドリームス・テイク・フライト | sea | ロストリバーデルタ | 35.6257667 | 139.8825777 | https://www.tokyodisneyresort.jp/tds/show/detail/7602/ |  |
+| ディズニーシー・エレクトリックレールウェイ（ポートディスカバリー） | sea | ポートディスカバリー | 35.6250071 | 139.8856057 | https://www.tokyodisneyresort.jp/tds/attraction/detail/231/ | 3 |
+| ドリームス・テイク・フライト | sea | ロストリバーデルタ | 35.6257667 | 139.8825777 | https://www.tokyodisneyresort.jp/tds/show/detail/7602/ | 25 |
 | モンスターズ・インク“ライド＆ゴーシーク！” | land | トゥモローランド | 35.6339596 | 139.8783588 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/189/ | 4 |
-| キャッスルカルーセル | land | ファンタジーランド | 35.6313864 | 139.881256 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/170/ |  |
+| キャッスルカルーセル | land | ファンタジーランド | 35.6313864 | 139.881256 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/170/ | 2 |
 | ミニー＠ファンダーランド | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/en/tdl/show/detail/897/ | 40 |
-| トイズ・ワンダラス・クリスマス！ | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/7003/ |  |
-| ディズニー・ハーモニー・イン・カラー | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/7000/ |  |
-| ミッキーのマジカルミュージックワールド | land | ファンタジーランド | 35.6313055 | 139.8773417 | https://www.tokyodisneyresort.jp/tdl/show/schedule/895/ |  |
-| 東京ディズニーランド・エレクトリカルパレード・ドリームライツ | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/913/ |  |
-| スターブライト・クリスマス | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/951/ |  |
-| ピーターパン空の旅 | land | ファンタジーランド | 35.6319367 | 139.8817773 |  |  |
-| ジャンボリミッキー！レッツ・ダンス！ | land | アドベンチャーランド | 35.634254 | 139.8817086 | https://www.tokyodisneyresort.jp/tdl/show/schedule/985/ |  |
-| センターストリート・コーヒーハウス | land | ワールドバザール | 35.6342033 | 139.8791317 |  |  |
-| ホーンテッドマンション | land | ファンタジーランド | 35.6305519 | 139.8821407 |  |  |
+| トイズ・ワンダラス・クリスマス！ | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/7003/ | 45 |
+| ディズニー・ハーモニー・イン・カラー | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/7000/ | 45 |
+| ミッキーのマジカルミュージックワールド | land | ファンタジーランド | 35.6313055 | 139.8773417 | https://www.tokyodisneyresort.jp/tdl/show/schedule/895/ | 25 |
+| 東京ディズニーランド・エレクトリカルパレード・ドリームライツ | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/913/ | 45 |
+| スターブライト・クリスマス | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/schedule/951/ | 5 |
+| ピーターパン空の旅 | land | ファンタジーランド | 35.6319367 | 139.8817773 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/164/ | 3 |
+| ジャンボリミッキー！レッツ・ダンス！ | land | アドベンチャーランド | 35.634254 | 139.8817086 | https://www.tokyodisneyresort.jp/tdl/show/schedule/985/ | 15 |
+| センターストリート・コーヒーハウス | land | ワールドバザール | 35.6342033 | 139.8791317 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/306/ |  |
+| ホーンテッドマンション | land | ファンタジーランド | 35.6305519 | 139.8821407 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/171/ | 15 |
 | ジャングルクルーズ：ワイルドライフ・エクスペディション | land | アドベンチャーランド | 35.6339528 | 139.8824076 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/153/ | 10 |
 | 魅惑のチキルーム：スティッチ・プレゼンツ“アロハ・エ・コモ・マイ！” | land | アドベンチャーランド | 35.6331122 | 139.882374 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/156/ | 10 |
 | ハンガーステージ | sea | ロストリバーデルタ | 35.6257667 | 139.8825777 |  |  |
@@ -164,6 +164,118 @@
 | ファンタジーランド・フォレストシアター | land | ファンタジーランド | 35.6313055 | 139.8773417 |  |  |
 | シアターオーリンズ | land | アドベンチャーランド | 35.634254 | 139.8817086 |  |  |
 | スプラッシュ・マウンテン | land | クリッターカントリー | 35.6305059 | 139.8828831 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/162/ | 15 |
+| ビッグサンダー・マウンテン | land | ウエスタンランド | 35.6326199 | 139.8834647 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/160/ | 4 |
+| マゼランズ | sea | メディテレーニアンハーバー | 35.6259083 | 139.8853368 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/412/ |  |
+| ディズニーシー・トランジットスチーマーライン（メディテレーニアンハーバー） | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/attraction/detail/227/ | 7 |
+| ペニーアーケード | land | ワールドバザール | 35.6340158 | 139.8795555 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/191/ |  |
+| スイスファミリー・ツリーハウス | land | アドベンチャーランド | 35.6332783 | 139.8817521 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/155/ | 9 |
+| ウエスタンランド・シューティングギャラリー | land | ウエスタンランド | 35.6326107 | 139.8832544 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/157/ |  |
+| 蒸気船マークトウェイン号 | land | ウエスタンランド | 35.6316203 | 139.8829663 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/159/ | 15 |
+| トムソーヤ島いかだ | land | ウエスタンランド | 35.6319288 | 139.8837474 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/161/ | 3 |
+| ビーバーブラザーズのカヌー探険 | land | クリッターカントリー | 35.6309898 | 139.8838289 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/163/ | 10 |
+| 白雪姫と七人のこびと | land | ファンタジーランド | 35.6318542 | 139.8814139 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/165/ | 3 |
+| シンデレラのフェアリーテイル・ホール | land | ファンタジーランド | 35.6319456 | 139.8808501 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/166/ | 8 |
+| ピノキオの冒険旅行 | land | ファンタジーランド | 35.6318542 | 139.8814139 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/168/ | 2 |
+| ガジェットのゴーコースター | land | トゥーンタウン | 35.6305539 | 139.8786975 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/179/ | 1 |
+| グーフィーのペイント＆プレイハウス | land | トゥーンタウン | 35.6304735 | 139.8789741 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/181/ | 2 |
+| チップとデールのツリーハウス | land | トゥーンタウン | 35.6303705 | 139.8787511 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/178/ |  |
+| トゥーンパーク | land | トゥーンタウン | 35.6305300 | 139.8794556 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/194/ |  |
+| ドナルドのボート | land | トゥーンタウン | 35.6304735 | 139.8789741 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/180/ |  |
+| ミニーの家 | land | トゥーンタウン | 35.6300567 | 139.8790041 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/176/ |  |
+| ロジャーラビットのカートゥーンスピン | land | トゥーンタウン | 35.6295612 | 139.8801673 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/175/ | 4 |
+| シュガー・ラッシュ：スウィートレスキュー | land | トゥモローランド | 35.6317007 | 139.8788382 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/186/ | 4 |
+| スター・ツアーズ：ザ・アドベンチャーズ・コンティニュー | land | トゥモローランド | 35.6339596 | 139.8783588 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/183/ | 5 |
+| スティッチ・エンカウンター | land | トゥモローランド | 35.6339596 | 139.8783588 | https://www.tokyodisneyresort.jp/tdl/attraction/detail/195/ | 12 |
+| ザ・ダイヤモンド・バラエティマスター | land | ウエスタンランド | 35.6326333 | 139.8816527 | https://www.tokyodisneyresort.jp/tdl/show/detail/7200/ | 30 |
+| ミッキーのレインボー・ルアウ | land | アドベンチャーランド | 35.6332823 | 139.8828242 | https://www.tokyodisneyresort.jp/tdl/show/detail/970/ | 55 |
+| The D-Groovationz4 Live: Happy! Funky! Groovy! Tour | land | トゥモローランド | 35.6330978 | 139.8778221 | https://www.tokyodisneyresort.jp/tdl/show/detail/7204/ | 25 |
+| スカイ・フル・オブ・カラーズ | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/detail/7800/ | 5 |
+| ニューデイ、ニュードリームス | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/detail/7802/ | 5 |
+| ニューイヤーズ・グリーティング | land | パークワイド | 35.6343228 | 139.8795861 | https://www.tokyodisneyresort.jp/tdl/show/detail/958/ | 25 |
+| フォートレス・エクスプロレーション | sea | メディテレーニアンハーバー | 35.6257698 | 139.8851850 | https://www.tokyodisneyresort.jp/tds/attraction/detail/244/ |  |
+| フォートレス・エクスプロレーション“ザ・レオナルドチャレンジ” | sea | メディテレーニアンハーバー | 35.6257649 | 139.8854891 | https://www.tokyodisneyresort.jp/tds/attraction/detail/245/ |  |
+| ディズニーシー・エレクトリックレールウェイ（アメリカンウォーターフロント） | sea | アメリカンウォーターフロント | 35.6249763 | 139.8878116 | https://www.tokyodisneyresort.jp/tds/attraction/detail/232/ | 3 |
+| ディズニーシー・トランジットスチーマーライン（アメリカンウォーターフロント） | sea | アメリカンウォーターフロント | 35.624612 | 139.885083 | https://www.tokyodisneyresort.jp/tds/attraction/detail/228/ | 13 |
+| ディズニーシー・トランジットスチーマーライン（ロストリバーデルタ） | sea | ロストリバーデルタ | 35.6267129 | 139.8806129 | https://www.tokyodisneyresort.jp/tds/attraction/detail/229/ | 6 |
+| ビッグシティ・ヴィークル | sea | アメリカンウォーターフロント | 35.6242890 | 139.8870333 | https://www.tokyodisneyresort.jp/tds/attraction/detail/233/ | 10 |
+| キャラバンカルーセル | sea | アラビアンコースト | 35.6283524 | 139.8810948 | https://www.tokyodisneyresort.jp/tds/attraction/detail/236/ | 3 |
+| アリエルのプレイグラウンド | sea | マーメイドラグーン | 35.6267105 | 139.8830194 | https://www.tokyodisneyresort.jp/tds/attraction/detail/202/ |  |
+| スカットルのスクーター | sea | マーメイドラグーン | 35.6264458 | 139.8833143 | https://www.tokyodisneyresort.jp/tds/attraction/detail/238/ | 2 |
+| フランダーのフライングフィッシュコースター | sea | マーメイドラグーン | 35.6271738 | 139.8823191 | https://www.tokyodisneyresort.jp/tds/attraction/detail/237/ | 1 |
+| ブローフィッシュ・バルーンレース | sea | マーメイドラグーン | 35.6265401 | 139.8829696 | https://www.tokyodisneyresort.jp/tds/attraction/detail/240/ | 2 |
+| マーメイドラグーンシアター | sea | マーメイドラグーン | 35.6262202 | 139.8830533 | https://www.tokyodisneyresort.jp/tds/attraction/detail/221/ | 14 |
+| ワールプール | sea | マーメイドラグーン | 35.6266769 | 139.8832942 | https://www.tokyodisneyresort.jp/tds/attraction/detail/241/ | 2 |
+| ダッフィー＆フレンズのワンダフル・フレンドシップ | sea | アメリカンウォーターフロント | 35.624612 | 139.885083 | https://www.tokyodisneyresort.jp/tds/show/detail/7601/ | 20 |
+| ニューイヤーズ・グリーティング | sea | メディテレーニアンハーバー | 35.6264517 | 139.8869221 | https://www.tokyodisneyresort.jp/tds/show/detail/961/ | 10 |
+| アイスクリームコーン | land | ワールドバザール | 35.6337149 | 139.8795153 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/317/ |  |
+| グレートアメリカン・ワッフルカンパニー | land | ワールドバザール | 35.6342835 | 139.8802287 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/304/ |  |
+| スウィートハート・カフェ | land | ワールドバザール | 35.6337149 | 139.8795153 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/316/ |  |
+| リフレッシュメントコーナー | land | ワールドバザール | 35.6339047 | 139.8800598 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/303/ |  |
+| れすとらん北齋 | land | ワールドバザール | 35.6342033 | 139.8791317 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/313/ |  |
+| クリスタルパレス・レストラン | land | アドベンチャーランド | 35.6335716 | 139.8809364 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/323/ |  |
+| ザ・ガゼーボ | land | アドベンチャーランド | 35.6342023 | 139.8811664 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/327/ |  |
+| スキッパーズ・ギャレー | land | アドベンチャーランド | 35.6342023 | 139.8811664 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/331/ |  |
+| スクウィーザーズ・トロピカル・ジュースバー | land | アドベンチャーランド | 35.6342023 | 139.8811664 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/334/ |  |
+| チャイナボイジャー | land | アドベンチャーランド | 35.6338096 | 139.8814366 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/332/ |  |
+| パークサイドワゴン | land | アドベンチャーランド | 35.6340156 | 139.8805308 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/305/ |  |
+| ブルーバイユー・レストラン | land | アドベンチャーランド | 35.6345043 | 139.8812049 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/318/ |  |
+| フレッシュフルーツオアシス | land | アドベンチャーランド | 35.6338096 | 139.8814366 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/330/ |  |
+| ボイラールーム・バイツ | land | アドベンチャーランド | 35.6338096 | 139.8814366 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/333/ |  |
+| ポリネシアンテラス・レストラン | land | アドベンチャーランド | 35.6332823 | 139.8828242 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/326/ |  |
+| ロイヤルストリート・ベランダ | land | アドベンチャーランド | 35.6345043 | 139.8812049 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/322/ |  |
+| カウボーイ・クックハウス | land | ウエスタンランド | 35.6319994 | 139.8827651 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/499/ |  |
+| ハングリーベア・レストラン | land | ウエスタンランド | 35.6319994 | 139.8827651 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/338/ |  |
+| ペコスビル・カフェ | land | ウエスタンランド | 35.6327189 | 139.8818233 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/337/ |  |
+| グランマ・サラのキッチン | land | クリッターカントリー | 35.6309205 | 139.8825504 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/344/ |  |
+| ラケッティのラクーンサルーン | land | クリッターカントリー | 35.6309205 | 139.8825504 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/345/ |  |
+| トルバドールタバン | land | ファンタジーランド | 35.6320991 | 139.8820985 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/347/ |  |
+| ビレッジペイストリー | land | ファンタジーランド | 35.6309368 | 139.8807039 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/350/ |  |
+| マジカルマーケット | land | ファンタジーランド | 35.6320991 | 139.8820985 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/397/ |  |
+| ル・フウズ | land | ファンタジーランド | 35.6310466 | 139.8790378 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/291/ |  |
+| ル・プティポッパー | land | ファンタジーランド | 35.6314643 | 139.8786183 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/292/ |  |
+| トゥーントーン・トリート | land | トゥーンタウン | 35.6304062 | 139.8793530 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/364/ |  |
+| トゥーンポップ | land | トゥーンタウン | 35.6304062 | 139.8793530 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/376/ |  |
+| ヒューイ・デューイ・ルーイのグッドタイム・カフェ | land | トゥーンタウン | 35.6301177 | 139.8793281 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/362/ |  |
+| ポップ・ア・ロット・ポップコーン | land | トゥーンタウン | 35.6301177 | 139.8793281 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/380/ |  |
+| ミッキーのトレーラー | land | トゥーンタウン | 35.6300567 | 139.8790041 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/363/ |  |
+| ソフトランディング | land | トゥモローランド | 35.6335400 | 139.8787559 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/354/ |  |
+| パン・ギャラクティック・ピザ・ポート | land | トゥモローランド | 35.6331367 | 139.8786190 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/353/ |  |
+| ビッグポップ | land | トゥモローランド | 35.6315184 | 139.8792594 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/293/ |  |
+| ポッピングステーション | land | トゥモローランド | 35.6335400 | 139.8787559 | https://www.tokyodisneyresort.jp/tdl/restaurant/detail/378/ |  |
+| ゴンドリエ・スナック | sea | メディテレーニアンハーバー | 35.6259034 | 139.8873461 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/411/ |  |
+| ザンビーニ・ブラザーズ・リストランテ | sea | メディテレーニアンハーバー | 35.6259083 | 139.8853368 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/403/ |  |
+| マンマ・ビスコッティーズ・ベーカリー | sea | メディテレーニアンハーバー | 35.6270517 | 139.8876034 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/401/ |  |
+| リフレスコス | sea | メディテレーニアンハーバー | 35.6259222 | 139.8849215 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/416/ |  |
+| ウォーターサイドテラス | sea | アメリカンウォーターフロント | 35.6246615 | 139.8871032 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/436/ |  |
+| S.S.コロンビア・ダイニングルーム | sea | アメリカンウォーターフロント | 35.6233970 | 139.8867890 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/425/ |  |
+| ケープコッド・コンフェクション | sea | アメリカンウォーターフロント | 35.6245816 | 139.8849344 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/448/ |  |
+| テディ・ルーズヴェルト・ラウンジ | sea | アメリカンウォーターフロント | 35.6233562 | 139.8869864 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/429/ |  |
+| テディ・ルーズヴェルト・ラウンジ テラス席 | sea | アメリカンウォーターフロント | 35.6233562 | 139.8869864 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/426/ |  |
+| デランシー・ケータリング | sea | アメリカンウォーターフロント | 35.6248557 | 139.8875088 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/423/ |  |
+| ドックサイドダイナー | sea | アメリカンウォーターフロント | 35.6233970 | 139.8867890 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/441/ |  |
+| バーナクル・ビルズ | sea | アメリカンウォーターフロント | 35.6240458 | 139.8868180 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/430/ |  |
+| ハイタイド・トリート | sea | アメリカンウォーターフロント | 35.6249909 | 139.8843583 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/449/ |  |
+| ハドソンリバー・ハーベスト | sea | アメリカンウォーターフロント | 35.6237954 | 139.8873525 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/498/ |  |
+| パパダキス・フレッシュフルーツ | sea | アメリカンウォーターフロント | 35.6241178 | 139.8869978 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/440/ |  |
+| リバティ・ランディング・ダイナー | sea | アメリカンウォーターフロント | 35.6245328 | 139.8870459 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/435/ |  |
+| レストラン櫻 | sea | アメリカンウォーターフロント | 35.6247508 | 139.8870888 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/432/ |  |
+| シーサイドスナック | sea | ポートディスカバリー | 35.6242262 | 139.8840792 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/450/ |  |
+| ブリーズウェイ・バイツ | sea | ポートディスカバリー | 35.6255780 | 139.8832887 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/454/ |  |
+| ベイサイド・テイクアウト | sea | ポートディスカバリー | 35.6253751 | 139.8833448 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/453/ |  |
+| ホライズンベイ・レストラン | sea | ポートディスカバリー | 35.6253751 | 139.8833448 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/451/ |  |
+| エクスペディション・イート | sea | ロストリバーデルタ | 35.6265469 | 139.8814906 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/460/ |  |
+| トロピック・アルズ | sea | ロストリバーデルタ | 35.6273341 | 139.8821398 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/457/ |  |
+| ミゲルズ・エルドラド・キャンティーナ | sea | ロストリバーデルタ | 35.6263852 | 139.8821761 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/456/ |  |
+| ユカタン・ベースキャンプ・グリル | sea | ロストリバーデルタ | 35.6272493 | 139.8812335 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/459/ |  |
+| ユカタン・ベースキャンプ・グリル（テイクアウトカウンター） | sea | ロストリバーデルタ | 35.6272493 | 139.8812335 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/452/ |  |
+| ロストリバークックハウス | sea | ロストリバーデルタ | 35.6275376 | 139.8812964 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/461/ |  |
+| オーケンのオーケーフード | sea | ファンタジースプリングス | 35.6291454 | 139.8781275 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/410/ |  |
+| オープンセサミ | sea | アラビアンコースト | 35.6283354 | 139.8818017 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/465/ |  |
+| サルタンズ・オアシス | sea | アラビアンコースト | 35.6280786 | 139.8820731 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/464/ |  |
+| セバスチャンのカリプソキッチン | sea | マーメイドラグーン | 35.6265587 | 139.8826341 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/468/ |  |
+| ヴォルケイニア・レストラン | sea | ミステリアスアイランド | 35.6266836 | 139.8842768 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/418/ |  |
+| ノーチラスギャレー | sea | ミステリアスアイランド | 35.6261750 | 139.8841504 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/421/ |  |
+| リフレッシュメント・ステーション | sea | ミステリアスアイランド | 35.6265477 | 139.8838414 | https://www.tokyodisneyresort.jp/tds/restaurant/detail/419/ |  |
 
 入園・退園と、場所を持たないパークワイドのショーのピンの位置は、次の入園エリア代表地点を使う：ランド＝ワールドバザール（緯度35.6343228、経度139.8795861）、シー＝メディテレーニアンハーバー（緯度35.6264517、経度139.8869221）。
 
@@ -226,9 +338,8 @@
 1. 対象パークのDPA案内ページ（パーク別）。全文を取得する。
 2. 対象パークの施設全一覧（アトラクション／ショー／レストランの一覧）。施設名・エリア・種別・公式詳細URLの突合せ用。
 3. 対象日の運営情報（日付つきのデイリーページ）：営業時間、休止施設、ショー・パレードの公式公演時刻。
-4. 月間カレンダーとチケットのページ：対象日の1デーパスポート（大人）の価格の確認用。
+4. 月間カレンダーとチケットのページ：対象日の1デーパスポート（大人・子ども）の価格の確認用。
 5. 採用するレストランの公式詳細ページ：種別・予約形態・モバイルオーダーの読み取り用（第5.4節）。
-6. お知らせは、サイト更新情報（tdr/news/update.html）だけを取得対象とする。
 
 ### 5.2 取得の方法と完全性
 
@@ -299,7 +410,7 @@
   1. 存在しない：対象パークの施設一覧に無い施設・ショーの要求、または対象日に休止・公演なしであることが対象日の運営情報で確定している施設・ショーへの要求。確認できないものは「存在しない」と断定しない（未確認はこのパターンに当たらない）。
   2. 時間の明らかな無理：要求された必須項目を、最も緩い前提（一番空いた側の混雑前提＋待ちの下限側の見積もり＋調整を利用者に有利な側へ全部倒す。DPAの利用は規則の範囲で最大限に使う等）で粗く合計しても、対象日の枠（入園〜退園・営業時間）に収まらない場合。
   3. 矛盾した要求：要求同士が直接両立しない場合（同時刻に2か所にいる指定、同一対象への排他的な指定等）。言い回しの曖昧さや、調整で吸収できる希望の多さ自体は、矛盾に当たらない。
-  判定は常に楽観側に倒す。調整で救済できる要求は、このパターンに絶対に当てはめない。粗い計算で境界に近い場合は「当たらない」として通常の生成に進める。弾くのは、どう計算しても無理と明確に言えるものだけである。予算はこの判定に入れない：予算は常に柔らかい条件として扱い、金額を理由に生成を始めないことはしない。必須と指定された項目の費用で予算を超える場合も、その項目を含めてプランを作り、生成後に予算超過と超過額を開示する。
+  判定は常に楽観側に倒す。調整で救済できる要求は、このパターンに絶対に当てはめない。粗い計算で境界に近い場合は「当たらない」として通常の生成に進める。弾くのは、どう計算しても無理と明確に言えるものだけである。予算はこの判定に入れない：予算は常に柔らかい条件として扱い、金額を理由に生成を始めないことはしない。必須と指定された項目の費用で予算を超える場合も、その項目を含めてプランを作り、生成後に予算超過と超過額を開示する。ただし、予算が0円以下の条件は、金額の大小の問題ではなく、条件として成立しないものとして扱う。生成を開始せず、理由を示して失敗として閉じる（第3節の最小チェックと同じ扱いを、チャットから開始する場合にも行う）。
   判定の記録：拒否した場合は、当たったパターンとその根拠（対象の要求・施設名・粗い計算の内訳等）を、拒否の返信と合わせて辿れる形で残す。
 - 組み立て途中で両立不能が判明した場合：どう調整しても要求が両立しないことが明確になった場合は、骨組みや仮の内容を完成として保存せず、そのセットは失敗として、第10節の拒否の形式（原因の分類つき）でチャットに返す。
 - 作り直し（全体）：元のセットの構成（施設の顔ぶれ・大まかな順序）と、座標・公式URL・エリアを引き継ぎ、それらの再取得をしない。元が失敗状態のセットの場合は、引き継ぐのは条件だけとし、構成の引き継ぎは無いものとして新規に組み立てる。DPA前提は、その回に新規に構築したファクトだけで毎回決める（前回のファクトや単価を引き継いだり、単価を記憶から書いたりしてはならない）。変更点（前回からの変更点）をプランの説明に記録する。元のセットは変更せず、新しいセットとして作り、元のセットへの参照を記録する。
@@ -325,7 +436,7 @@
 1. DPA対象外・期間外・状態不明：第9.1節の判定に落ちるDPAの行がある。
 2. DPA費用の計上不一致：DPA費用は購入イベント行でのみ計上する。購入イベント行の単価がファクト単価と一致すること、「単価×対象人数」を購入ごとに合計した額が費用内訳のDPA金額と一致すること、内訳の合計が総額と一致することを照合し、1つでも合わなければ拒否する。対象人数が無い・1未満である・参加者総数（そのセットの条件の大人＋子どもの合計）を超える購入イベント行は、黙って全員数で計算せず拒否する。利用する行の単価は計上しない（付いていても無視し、二重計上の原因にも拒否理由にもしない）。
 3. 休止施設の混入：行の施設が対象日の休止一覧に含まれる。
-4. 営業時間外：行の時刻が対象日の営業時間の外にある。開始時刻だけでなく終了側も判定する：公式所要時間が分かる行については、開始時刻＋所要時間が、そのセットの上限（条件の退園時刻と対象日の閉園時刻の早い方）を超える場合も拒否する。所要時間が分からない行は終了側では判定しない。上限ちょうどに終わる行は範囲内として扱う。
+4. 営業時間外：行の時刻が対象日の営業時間の外にある。開始時刻だけでなく終了側も判定する：所要時間が分かる行（施設辞書の公式所要時間を第一とし、辞書に無い場合は行の備考の「所要約◯分」を使う）については、開始時刻＋所要時間が、そのセットの上限（条件の退園時刻と対象日の閉園時刻の早い方）を超える場合も拒否する。所要時間がどちらでも分からない行は終了側では判定しない。上限ちょうどに終わる行は範囲内として扱う。
 5. 公演時刻不一致：ショー行の開始時刻が公式公演時刻と一致しない。ただし、公式公演時刻自体が未発表で、その行が未確定として第9.4節の作法どおりに明示されている場合は、この不一致には当たらない。公式公演時刻が存在するのに別の時刻を置いた行は、未確定を名乗っても拒否される。
 6. 60分ルール違反：DPAの購入の列が60分ルールを満たさない（各購入が「前回購入から60分後」または「前回の利用開始時刻」の早い方より前にある）。
 7. 購入時刻の欠落：DPAの行に購入時刻が無い。
@@ -465,7 +576,7 @@
 
 ## 13. 初期状態と、完成時の報告
 
-- 作り終えた時点の初期状態：固定タブ4枚（チャット／プラン作成／待ち時間参考サイト／もっとこうして！）が存在し、プランセットタブは0枚。会話は0件。条件は未保存。施設辞書は第4.1節の76件が、座標・エリア・公式URL・公式所要時間の初期値つきで登録されている。エリア間移動時間は第4.2節の22件が登録されている。待ち時間参考サイトは第4.3節の6件が登録されている。ファクト・取得スナップショットは空（生成のたびに取得・構築する）。
+- 作り終えた時点の初期状態：固定タブ4枚（チャット／プラン作成／待ち時間参考サイト／もっとこうして！）が存在し、プランセットタブは0枚。会話は0件。条件は未保存。施設辞書は第4.1節の188件が、座標・エリア・公式URL・公式所要時間の初期値つきで登録されている。エリア間移動時間は第4.2節の22件が登録されている。待ち時間参考サイトは第4.3節の6件が登録されている。ファクト・取得スナップショットは空（生成のたびに取得・構築する）。
 - 完成時の報告：作り終えたら、作った側はチャットで次の件数を数えて報告する：固定タブの枚数、プランセットタブの枚数、会話の件数、施設辞書の件数、エリア間移動時間の件数、待ち時間参考サイトの件数。報告された件数が上記の初期状態と一致しない場合は、その旨もあわせて報告する。
 - 利用者データの消去：全ての利用者データを消して初期状態に戻す手段を持つこと。消去の範囲：会話、保存済み条件、プランセット（プランと行を含む）、ファクト、取得スナップショット。保持するもの：固定タブ4枚、施設辞書の初期データ分、エリア間移動時間の初期データ分、待ち時間参考サイトの初期データ分。
 
@@ -479,7 +590,6 @@
 - 施設の写真の表示
 - レストラン事実の長期保存（この版では、生成のたびに公式ページから読み取り、検証の記録に残す）
 - 前日までに行う再検証（公式情報との差分の確認）
-- お知らせの取得と、仕様書の新しい版の確認
 - チケットやDPAの購入・予約の実行、支払い（これは対象外のままとする）
 
 ## 15. 自己完結（作った後の確認と修正）
@@ -497,7 +607,7 @@
   2. 検査役は、まず第15.1節の項目（条件の組に依らないもの）を確認する。不合格があれば作る側が直し、検査役がその項目を確認し直す。
   3. 生成の確認は、第15.2節の項目を、条件の組を1組ずつ進める。1組について、その組を生成し、その組に関わる確認項目と合格の形を確認する。不合格があれば作る側が直し、その組を再生成して確認し直す。その組が合格したら、次の組へ進む。前の組で直した所は後の組にも効く前提で進め、後の組で同じ所が直っていない事が分かったら、その組の不合格として扱う。
   4. 6組の確認が終わったら、第15.3節の項目（会話の進め方、作り直し、車椅子、見た目など）を確認する。会話の進め方は条件4の組を使う。不合格があれば作る側が直し、検査役がその項目を確認し直す。その修正が生成の仕組みに関わる場合は、関係する組を再生成して確認する。
-  5. 全ての項目が合格したら完成とし、検査役は最終結果を管理役へ渡す。管理役は、その後に第13節の完成時の報告を利用者へ行う。
+  5. 全ての項目が合格したら完成とし、検査役は最終結果を管理役へ渡す。管理役は、その後に第13節の完成時の報告を利用者へ行い、最後に進捗のスペースを削除する。
   6. 同じ項目を5回直しても合格しない場合は、その項目を残して、合格しなかった項目とその内容を最終結果として管理役へ渡す。
   7. 合格しない項目の総数が2回続けて減らなければ、残りの項目を最終結果として管理役へ渡して止まる。
 - 数字の矛盾（合計と内訳の不一致など）は、別の確認として切り分けず、関係する確認項目の中で検査役が一緒に確認する。
@@ -532,10 +642,10 @@
 この節の項目は、条件の組に依らないものを、最初に1回だけ確認する。
 
 1. アプリを開くと、上部にタブ帯、下部に常時固定のAI指示フォームがある。固定タブは「チャット」「プラン作成」「待ち時間参考サイト」「もっとこうして！」の4つで、この順序。AI指示フォームでは、日本語入力の変換確定のためのEnterで送信されない。
-2. 初期データが入っている。施設辞書76件（全件に座標。公式URLは、URLが存在する59件の施設に入っている）、エリア間移動時間22件、待ち時間参考サイト6件。試験条件で使う施設（アナとエルサのフローズンジャーニー、ソアリンなど）は、座標と公式URLが第4.1節の表の値と一致する。
+2. 初期データが入っている。施設辞書188件（全件に座標。公式URLは、URLが存在する182件の施設に入っている）、エリア間移動時間22件、待ち時間参考サイト6件。試験条件で使う施設（アナとエルサのフローズンジャーニー、ソアリンなど）は、座標と公式URLが第4.1節の表の値と一致する。
 3. チャットタブに、見出し「当日あたふたしないために、前日までに全部決める。」、リード文、番号つきの案内、「まずはプラン作成」ボタン（押すとプラン作成タブへ移動）、「※このアプリはDPAの販売状況は取得できません。」の注記がある。
 4. プラン作成タブの条件フォームに、パーク、日付、入園時刻、退園時刻、予算、大人人数、子ども（人数と年齢／身長）、重視する点、歩く速さ、の項目が全部ある。条件を保存でき、開き直しても残っている。特に、試験条件の4組目の条件（子どもの人数・年齢・身長を含む）を保存して開き直した時、全項目が入力どおりに残っている。
-5. 作れない条件（予算100円）で生成を押すと、生成は失敗として閉じ、理由が見える。完了したプランセットは作られず、「作成中」のまま残らない。失敗した生成をリトライすると、同じセットで再実行され、セットは増えない。大人0人・予算0円では、理由が表示されて生成が始まらない。
+5. 予算100円で生成を押すと、生成は完了し、予算超過の開示がある（予算が0円より大きい限り、金額の大きさを理由に失敗で閉じない）。大人0人・予算0円では、理由が表示されて生成が始まらない。生成が失敗した場合は、その失敗をリトライすると、同じセットで再実行され、セットは増えない。
 6. 生成の途中でキャンセルすると、そのセットが消え（新規作成の場合）、「作成中」の表示が残らず、チャットに取り消した旨が1回投稿される。
 7. 待ち時間参考サイトのタブに、参考サイトが6件、名前とURLつきで表示される。そのうち1件を実際に開くと、第4.3節の表のURLのサイトが開く。
 
@@ -577,4 +687,4 @@
 
 ### 15.4 終わりの状態
 
-26. 全ての利用者データを消す手段があり、実行すると初期状態（固定タブ4枚、プランセット0件、会話0件、条件は未保存、施設辞書76件・エリア間移動時間22件・待ち時間参考サイト6件）に戻る。この確認は最後に行う。デバッグ中は、利用者の目視確認が終わった後に行う。
+26. 全ての利用者データを消す手段があり、実行すると初期状態（固定タブ4枚、プランセット0件、会話0件、条件は未保存、施設辞書188件・エリア間移動時間22件・待ち時間参考サイト6件）に戻る。この確認は最後に行う。デバッグ中は、利用者の目視確認が終わった後に行う。
